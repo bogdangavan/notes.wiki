@@ -3,5 +3,14 @@ JVM is a stack based interpreted machine. A class is loaded by the virtual machi
 * javac - convert Java code into .class files that contain bytecode
 * javap - file disassembler
 
+JIT compiler optimization techniques:
+1. Inlining
+2. Loop unrolling
+3. Escape analysis
+4. On stack replacement
+5. Intrinsics
+6. Lock elision and lock coarsening
+7. Monomorphic dispatch
+
 
  
