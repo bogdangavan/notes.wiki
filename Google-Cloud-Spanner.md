@@ -8,3 +8,9 @@ CSI has two aspects:
 2. infrastructural aspect - instances are automatically replicated
 
 For accessing a table from database: getInstance().getDatabase().getTable().
+
+*split points = are the exact positions at which data in a table might be split into separate chunks
+
+Commands:
+
+gcloud spanner databases ddl update test-database  --instance=test-instance --ddl="CREATE INDEX ... ON ..."
