@@ -14,3 +14,8 @@ For accessing a table from database: getInstance().getDatabase().getTable().
 Commands:
 
 gcloud spanner databases ddl update test-database  --instance=test-instance --ddl="CREATE INDEX ... ON ..."
+
+Two types of transactions: 
+1. read-only
+2. read-write
+
