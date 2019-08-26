@@ -19,3 +19,8 @@ Two types of transactions:
 1. read-only
 2. read-write
 
+Pricing  based on : 
+1. computing power
+2. data storage
+3. network cost
+
