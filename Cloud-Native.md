@@ -34,3 +34,18 @@ Messaging protocols:
 3. MQTT
 4. AMQP
 
+# Gateway
+1. Routing - one of the most common functions of a gateway. 
+2. Aggregation - can act as an aggregator- takes one request from the client and makes multiple requests to backend services. 
+- reduces the traffic between client and services
+3. Offloading - takes different functionality from individual services and do them at the gateway level as:
+* Authentication and authorization
+* Rate limiting, retry policies, circuit breaking
+* Caching
+* SSL offloading
+* Logging and monitoring
+
+Tested solutions: NGINX, HAProxy, Envoy. All are reverse proxies that offer load balancing, SSL and routing.
+
+
+ 
