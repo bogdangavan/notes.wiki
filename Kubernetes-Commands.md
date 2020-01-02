@@ -3,4 +3,4 @@
 * kubectl get pods
 * kubectl get deployments
 * kubectl describe deployments/image
-* 
+* kubectl get pods -o wide
