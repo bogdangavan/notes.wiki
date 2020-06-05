@@ -4,3 +4,7 @@
 * kubectl get deployments
 * kubectl describe deployments/image
 * kubectl get pods -o wide
+
+
+
+ss -tunap | grep 8080 
