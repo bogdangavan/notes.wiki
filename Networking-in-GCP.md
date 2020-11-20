@@ -17,3 +17,12 @@ Subnets are regional. A subnet is an IP address range. Four IPs in the range are
 Subnets can be expanded, but can not be shrunk and should stay in RFC 1918 space.
 Ip Addresses are internal and external. 
 
+IAM roles: primitive, predefined, custom.
+
+Primitive: owner, editor, viewer, billing administrator
+
+Network viewer: read-only access to all networking resources
+Network admin: permissions to create, modify, and delete networking resources except for firewall rules and SSL certificates
+Security admin: permissions to create, modify, and delete firewall rules and SSL certificates. 
+
+
