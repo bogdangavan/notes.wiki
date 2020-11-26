@@ -25,4 +25,16 @@ Network viewer: read-only access to all networking resources
 Network admin: permissions to create, modify, and delete networking resources except for firewall rules and SSL certificates
 Security admin: permissions to create, modify, and delete firewall rules and SSL certificates. 
 
+Shared VPC: allows an organization to share resources from different projects to a common VPC network. One project is the host project and can attach one or more other service projects to it.
+Roles: Organization Admin, Shared VPC Admin, Service Project Admin
+
+Organization Admin provides Shared VPC Admin(enabled shared VPC for host project, attaches services projects).
+Service Project Admin should have a compute instance admin role. Can create resources in shared VPC like VM instances, instance templates, and groups, static internal IP, load balancers. 
+
+First, an Organization Admin nominates a Shared VPC Admin. The Shared VPC Admin then enables shared VPC for the host project and delegates access to some or all subnets of the shared VPC network by granting the Network User role. Finally, the Network User creates resources in his/her Service Project.
+
+Shared VPC is a centralized approach to multi-project networking because security and network policy occur in a single designated VPC network.
+
+HTTP(S) load balancing: global load balancing, http on port 80 or 8080, https on port 443, supports IPv4 and IPv6, autoscaling
+Cloud Armor works with HTTP(S) load balancer in order to prevent DDoS attacks. 
 
