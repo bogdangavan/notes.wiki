@@ -38,3 +38,5 @@ Shared VPC is a centralized approach to multi-project networking because securit
 HTTP(S) load balancing: global load balancing, http on port 80 or 8080, https on port 443, supports IPv4 and IPv6, autoscaling
 Cloud Armor works with HTTP(S) load balancer in order to prevent DDoS attacks. 
 
+MTU(Maximum Transmission Unit) - 1460 bytes
+
