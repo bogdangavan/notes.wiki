@@ -6,3 +6,5 @@
 - does not support concurrency and locking
 - gcsfuse
  
+DEK - data encryption key
+KEK - key encryption key
