@@ -10,3 +10,19 @@ DEK - data encryption key
 KEK - key encryption key
 
 Use Cloud IAM to define who can view or change the configurations of your GKE clusters, and use Kubernetes RBAC to define who can view or change Kubernetes objects inside those clusters.
+
+
+# Cloud Dataproc
+
+- managed service for batch processing, querying, streaming and ML
+- cost effective, fully managed, fast and scalable
+- Apache Spark, Hadoop
+
+# Cloud Data Fusion
+
+- fully manged, cloud native, enterprise data integration service for quickly building and managing data pipelines
+- graphical no code tool
+
+# Data Catalog
+
+- fully managed and highly scalable data discovery and metadata management service
