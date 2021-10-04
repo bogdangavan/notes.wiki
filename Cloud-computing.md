@@ -1,0 +1,5 @@
+* on-demand self-service
+* broad network access
+* resource pooling
+* rapid elasticity
+* measured service
