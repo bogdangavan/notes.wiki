@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+https://cloud.google.com/architecture/devops/technical
