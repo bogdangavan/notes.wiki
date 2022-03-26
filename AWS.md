@@ -1,0 +1,1 @@
+Instance Metadata Service - provides information about a EC2 instance, but can be used only by the instance
