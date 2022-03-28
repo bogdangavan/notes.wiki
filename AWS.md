@@ -1,1 +1,7 @@
-Instance Metadata Service - provides information about a EC2 instance, but can be used only by the instance
+EC2 instance: 
+ - Instance Metadata Service - provides information about a EC2 instance, but can be used only by the instance
+ - User data - scripts instance to configure itself
+             - executed only in the first boot
+             - limited to 16kb
+
+
