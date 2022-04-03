@@ -4,4 +4,11 @@ EC2 instance:
              - executed only in the first boot
              - limited to 16kb
 
+Instance Store Volumes:
+- ephemeral
 
+
+Amazon Elastic Block Store(EBS):
+- data independent from instance
+- pay for provisioned storage
+- exist in a single AZ
