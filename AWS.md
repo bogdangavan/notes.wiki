@@ -12,3 +12,6 @@ Amazon Elastic Block Store(EBS):
 - data independent from instance
 - pay for provisioned storage
 - exist in a single AZ
+
+
+-> VPC -> Subnets -> Internet Gateway -> Route table
